@@ -1,13 +1,3 @@
-terraform {
-  required_version = ">=1.5.7"
-  required_providers {
-    aws = {
-      source  = "hashicorp/aws"
-      version = "~> 5.0"
-    }
-  }
-}
-
 # Allowed IP ranges for secure access
 variable "allowed_ip_range" {
   description = "List of IP address ranges allowed to access the instances"
